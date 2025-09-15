@@ -1,0 +1,67 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Lato", sans-serif;
+}
+header{
+    height:25px;
+    background-color: black;
+}
+header p {
+    color: #ffffff;
+    text-align: center;
+    font-size: 8px;
+    padding: 5px;
+}
+span{
+    font-weight: bold;
+}
+nav{
+    display: flex;
+    justify-content: flex-start;
+    gap: 15px;
+}
+nav img {
+    width: 150px;
+    padding: 10px;
+}
+nav p {
+    font-weight: bold;
+    padding: 12px;
+    cursor: pointer;
+}
+nav p:hover {
+    color: aliceblue;
+}
+video{
+    aspect-ratio: 1920/932;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.box2{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+.collage{
+    text-transform: uppercase;
+    font-size: 50px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    padding: 30px;
+}
+.img1{
+    height: 550px;
+}
+.subtitle{
+    margin-top: 330px;
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 25px;
+    padding: 30px;
+}
+.subtitle a {
+    color: black;
+    gap: 20px;
+}
